@@ -1,4 +1,4 @@
-BOJOLJMLLJ
+COURSE INFORMATION
 Author: Niyah Tucker
 
 
